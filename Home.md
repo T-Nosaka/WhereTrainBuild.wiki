@@ -1,8 +1,9 @@
-Welcome to the WhereTrainBuild wiki!
+# Welcome to the WhereTrainBuild wiki!
 
 Hello! every one.
 
-About
+* About
+
 WhereTrainBuild is a tool that builds railroad information for Android apps.
 Build a route and place stations.
 By connecting the stations, it becomes a railway track.
