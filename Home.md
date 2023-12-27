@@ -13,3 +13,6 @@ If you build a schedule on that route, it becomes a railroad.
 Once the completed railway information is published on the site below, it can be downloaded from the Android app.
 https://wheretrainhub.live-on.net/
 
+* Android apps
+
+https://play.google.com/store/apps/details?id=org.dwmedia.wheretrain&pcampaignid=MKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1&pli=1
